@@ -1,12 +1,16 @@
 Welcome to the SimpleMachines wiki!
 
-Some ideas for pages:
+brief overview
 
-Tools
+showcase image
+
+main features
+
+### Tools
 - Rotator Tool
 - Policy Modifier
 
-Machines
+### Machines
 - Item Transfer Policy
   - Liquid Transfer
 - Auto Crafter
